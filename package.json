@@ -70,7 +70,7 @@
         "webpack-merge": "^4.2.2"
     },
     "dependencies": {
-        "cross-spawn": "^7.0.0",
+        "cross-spawn": "^7.1.0",
         "fs-extra": "^8.1.0",
         "lodash": "^4.17.19",
         "node-hid": "2.1.1",
