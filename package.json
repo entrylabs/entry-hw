@@ -82,5 +82,11 @@
         "tar": "^6.0.1",
         "winston": "^3.2.1",
         "winston-daily-rotate-file": "^4.4.2"
+    },
+    "resolutions": {
+        "**/webpack-cli/cross-spawn": "^6.0.8",
+        "**/webpack-cli/loader-utils": "^1.4.1",
+        "**/engine.io-client/xmlhttprequest-ssl": "^1.6.2",
+        "**/engine.io-client/ws": "^6.2.7"
     }
 }
