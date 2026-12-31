@@ -1,0 +1,21 @@
+{
+    "id": "160201",
+    "name": {
+        "en": "MODI Plus",
+        "ko": "MODI Plus"
+    },
+    "category": "module",
+    "platform": ["win32", "darwin"],
+    "icon": "modiplus.png",
+    "module": "modiplus.js",
+    "url": "http://www.luxrobo.com/",
+    "reconnect": true,
+    "hardware": {
+        "type": "serial",
+        "control": "slave",
+        "duration": 20,
+        "vendor": ["LUXROBO", "Luxrobo", "luxrobo"],
+        "pnpId": ["VID_2FDE&PID_0003"],
+        "baudRate": 921600
+    }
+}
